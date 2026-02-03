@@ -1,0 +1,37 @@
+Attempting to create staff: Username=test_staff_1763922195, Email=test_staff_1763922195@example.com
+Attempting to create staff: Username=teacher001, Email=JB@GMAIL.COM
+Attempting to create staff: Username=jude, Email=JB@GMAIL.COM
+Duplicate Email found: Array
+(
+    [id] => 9
+    [role_id] => 2
+    [username] => teacher001
+    [password_hash] => $2y$10$0Phkd3jCOTcreiT9Oae9.O3eRs7Xe4l5HupCXgzozpcaDQL7rUnY6
+    [first_name] => JUDE
+    [last_name] => BEL
+    [email] => JB@GMAIL.COM
+    [photo] => 
+    [phone] => 
+    [admission_number] => 
+    [status] => active
+    [must_change_password] => 1
+    [created_at] => 2025-11-23 18:32:32
+    [updated_at] => 2025-11-23 18:32:32
+    [dob] => 
+    [nationality] => 
+    [address] => 
+    [profile_pic] => 
+    [medical_notes] => 
+)
+
+Attempting to create staff: Username=akam, Email=AK@gmail.com
+Attempting to create staff: Email=sam@gmail.com, CreateAccount=No
+Attempting to create staff: Email=sim@gmail.com, CreateAccount=No
+Attempting to create staff: Email=Du@gmail.com, CreateAccount=No
+Attempting to create staff: Email=op@gmail.com, CreateAccount=No
+Attempting to create staff: Email=wa@gmail.com, CreateAccount=No
+Attempting to create staff: Email=wa@gmail.com, CreateAccount=No
+Attempting to create staff: Email=ak@gmail.com, CreateAccount=No
+Attempting to create staff: Email=ak@gmail.com, CreateAccount=No
+Attempting to create staff: Email=ak@gmail.com, CreateAccount=No
+Attempting to create staff: Email=aak@gmail.com, CreateAccount=No

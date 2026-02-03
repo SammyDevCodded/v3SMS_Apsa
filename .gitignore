@@ -1,0 +1,12 @@
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+.env
+.idea
+.vscode
+*.log
+*.tmp
+/tmp
+.DS_Store
+Thumbs.db
